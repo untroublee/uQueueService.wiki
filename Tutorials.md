@@ -7,15 +7,18 @@
 # Getting Started
 Here are a few guides on how to get started with uQueueService after installation
 ## Require the module
-
-## Create a `Queue`
 ```lua
+-- Services --
 local SSS = game:GetService("ServerScriptService")
 local Players = game:GetService("Players")
 
+-- Modules --
 local uQueueService = require(SSS:WaitForChild("uQueueService"))
 local Types = require(SSS:WaitForChild("uQueueService"):WaitForChild("Types"))
-
+```
+## Create a `Queue`
+```lua
+-- Variables --
 local queueParams : Types.Queue = {
     MinPlayers = 2,
     MaxPlayers = 4,
@@ -29,6 +32,8 @@ local newQueue = uQueueService.new(queueParams)
 
 ## Add players to a `Queue`
 ```lua
+-- Events --
+
 Players.PlayerAdded:Connect(function(plr)
     newQueue:AddPlayer(plr)
 end)
@@ -44,11 +49,16 @@ end)
 # Apply teleport data
 ```lua
 -- new script
+-- Services --
 local SSS = game:GetService("ServerScriptService")
 local Players = game:GetService("Players")
 
+-- Modules --
+
 local uQueueService = require(SSS:WaitForChild("uQueueService"))
 local Types = require(SSS:WaitForChild("uQueueService"):WaitForChild("Types"))
+
+-- Variables --
 
 local queueParams : Types.Queue = {
     MinPlayers = 2,
@@ -61,4 +71,43 @@ local queueParams : Types.Queue = {
 }
 
 local newQueue = uQueueService.new(queueParams)
+```
+## Full script:
+```lua
+-- Services --
+local SSS = game:GetService("ServerScriptService")
+local Players = game:GetService("Players")
+
+-- Modules --
+
+local uQueueService = require(SSS:WaitForChild("uQueueService"))
+local Types = require(SSS:WaitForChild("uQueueService"):WaitForChild("Types"))
+
+-- Variables --
+
+local queueParams : Types.Queue = {
+    MinPlayers = 2,
+    MaxPlayers = 4,
+    Countdown = 3,
+    PlaceId = 5862384328632478273,
+    
+    TpData = "Hello world!"
+    -- Can be any value
+}
+
+local newQueue = uQueueService.new(queueParams)
+
+-- Events --
+
+Players.PlayerAdded:Connect(function(plr)
+    newQueue:AddPlayer(plr)
+end)
+
+Players.PlayerRemoved:Connect(function(plr)
+    newQueue:RemovePlayer(plr)
+end)
+
+newQueue:Initiated:Connect(function()
+    print(`Queue has been initated! Teleporting players {newQueue.queued}...`)
+end)
 ```
