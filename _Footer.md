@@ -1,2 +1,1 @@
-> Brought to you by signupredirectlol
-> Original module by RequiredModule
+> Brought to you by signupredirectlol | Original module by RequiredModule
