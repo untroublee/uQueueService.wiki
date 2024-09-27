@@ -10,6 +10,16 @@ Returns an array of `Queue`s
 
 # Queue Parameters
 
+# Queue Events
+## PlayerAdded -> plr : `Player`
+Fires when a `Player` is added to the `Queue`.
+## PlayerRemoved -> plr : `Player`
+Fires when a `Player` is removed from the `Queue`.
+## Initiated
+Fires when a `Queue` is initated (finished counting down / method :Initiated() called)
+## that counting one if orgot -> newCount : `number`
+Fires when a `Queue`'s countdown has counted down one whole number
+
 # Queue Methods
 ## :AddPlayer(plr : Player) -> boolean
 Adds a player to the `Queue`. Returns true if added, returns false if failed.
