@@ -1,8 +1,8 @@
 # Installation
-- Get the model from the roblox marketplace
-- Download the model directly from github
+1. Download the model directly from github
+2. Put the module inside `ServerScriptService`
 
-**Put the module inside `ServerScriptService`!**
+Note: This will not be uploaded on the roblox marketplace due to requiring assets inside of the module
 
 # Getting Started
 Here are a few guides on how to get started with uQueueService after installation
