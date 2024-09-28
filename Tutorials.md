@@ -72,7 +72,7 @@ local queueParams : Types.Queue = {
 
 local newQueue = uQueueService.new(queueParams)
 ```
-## Full script:
+# Full script
 ```lua
 -- Services --
 local SSS = game:GetService("ServerScriptService")
