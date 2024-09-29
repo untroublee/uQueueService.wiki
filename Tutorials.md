@@ -1,5 +1,6 @@
 # Installation
 1. Download the model directly from github
+    - Click on `uQueueService.rbxm`, then click `View raw` to download
 2. Put the module inside `ServerScriptService`
 
 Note: This will not be uploaded on the roblox marketplace due to requiring assets inside of the module
