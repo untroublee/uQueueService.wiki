@@ -48,6 +48,12 @@ Destroys the `Queue`. The queue will not be usable after this.
 - The provided value from params on creation.
 - If provided, the teleport data of the `Queue` will be this value.
 - If not provided, this value defaults to `nil`
+- Insert PlayerAmt element into tpData
+When a `Queue` is initiated, uQueueService will insert another element into the tpData table if provided, named PlayerAmt.
+This is just how many players were in the queue when the queue was initiated.
+- DefaultData table
+At the top of the uQueueService module, you will find a table named DefaultData
+This can be edited so that when testing your game place, you will be able to experiment with custom teleport data
 ## countdown
 - The provided value from params on creation.
 - If provided, the countdown value of the `Queue` will be this value.
