@@ -15,12 +15,10 @@ local Players = game:GetService("Players")
 
 -- Modules --
 local uQueueService = require(SSS:WaitForChild("uQueueService"))
-local Types = require(SSS:WaitForChild("uQueueService"):WaitForChild("Types"))
 ```
 ## Create a `Queue`
 ```lua
--- Variables --
-local queueParams : Types.Queue = {
+local queueParams : uQueueService.QueueParams = {
     MinPlayers = 2,
     MaxPlayers = 4,
     Countdown = 3,
@@ -33,7 +31,6 @@ local newQueue = uQueueService.new(queueParams)
 
 ## Add players to a `Queue`
 ```lua
--- Events --
 
 Players.PlayerAdded:Connect(function(plr)
     newQueue:AddPlayer(plr)
@@ -57,18 +54,19 @@ local Players = game:GetService("Players")
 -- Modules --
 
 local uQueueService = require(SSS:WaitForChild("uQueueService"))
-local Types = require(SSS:WaitForChild("uQueueService"):WaitForChild("Types"))
 
 -- Variables --
 
-local queueParams : Types.Queue = {
+local queueParams : uQueueService.QueueParams = {
     MinPlayers = 2,
     MaxPlayers = 4,
     Countdown = 3,
     PlaceId = 5862384328632478273,
     
-    TpData = "Hello world!"
-    -- Can be any value
+    TpData = {
+        msg = "Hello World!"
+    }
+    -- TpData can be any value
 }
 
 local newQueue = uQueueService.new(queueParams)
