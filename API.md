@@ -6,9 +6,21 @@ If `IsGamePlace` is checked, this method will try to find any teleport data asso
 ## :GetQueueById(id : `string | number`) -> `Queue`
 Returns a `Queue` by its id provided in the params at creation. Returns nil if queue is not found.
 ## :GetQueues() -> `{}`
-Returns an array of `Queue`s
+Returns an array of all active `Queue`s
 
 # Queue Parameters
+## MinimumPlayers: number?,
+Decides how many players the `Queue` needs to start counting down
+## MaximumPlayers: number?,
+Decides how many players the `Queue` can hold
+## PlaceId: number?,
+Decides where the players in the `Queue` will be teleported when initiated
+## Countdown: number?,
+Decides how long the countdown for the `Queue` is
+## TeleportData: any?,
+Decides the data that will be sent to the target place when `Queue` is initiated
+## Id: (string|number)?
+Decides the queue's ID, can be used with :GetQueueById()
 
 # Queue Events
 ## PlayerAdded -> plr : `Player`
