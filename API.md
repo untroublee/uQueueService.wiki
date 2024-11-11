@@ -17,7 +17,7 @@ Fires when a `Player` is added to the `Queue`.
 Fires when a `Player` is removed from the `Queue`.
 ## Initiated
 Fires when a `Queue` is initated (finished counting down / method :Initiated() called)
-## that counting one if orgot -> newCount : `number`
+## CountTick -> newCount : `number`
 Fires when a `Queue`'s countdown has counted down one whole number
 
 # Queue Methods
